@@ -1,0 +1,9 @@
+# Backups e insumos que não vão para o repositório nem para o site
+mockups/png/
+carrossel/png/
+thumb-checkout.png
+oferta.md
+head.txt
+pixel.txt
+.claude/
+.vercel/
